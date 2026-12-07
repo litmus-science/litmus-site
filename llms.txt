@@ -1,6 +1,6 @@
 # Litmus Science
 
-> Litmus Science is a wet-lab ordering layer for AI agents and computational drug discovery teams. Describe an experiment in plain language, from a chat, an AI agent over MCP, or the web, and Litmus Science scopes it, matches it to vetted CROs and labs, shows the price, and runs it. Results come back ML-ready.
+> Litmus Science is the on-demand wet lab for TechBio: binding to function, with upfront pricing, fast turnaround, multi-step pipelines designed for learning per dollar, and machine-readable inputs and outputs, failures included. Order from the web, a chat, or an AI agent over MCP; Litmus matches the work to vetted labs and returns structured results.
 
 Litmus Science (litmus.science) is not affiliated with Litmus (litmus.com), the email testing company.
 
