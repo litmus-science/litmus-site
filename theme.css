@@ -1,0 +1,252 @@
+/* ============================================
+   Theme layer — bold sans, pastel pills, outlined shapes.
+   Loaded after every other stylesheet; remove the <link> to fall back to the base look.
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,800;1,9..40,800&display=swap');
+
+:root {
+    --ink: #1d1d1d;
+    --purple: #7575c8;
+    --bg-lav: #e3e3ff;
+    --bg-yel: #fff5c9;
+    --bg-pnk: #ffe4f9;
+    --bg-grn: #d4f5e2;
+    --bg-pch: #ffeeeb;
+    --bg-off: #f5f5f5;
+    --line: 2px solid var(--ink);
+
+    --white: #ffffff;
+    --off-white: var(--bg-off);
+    --primary: var(--ink);
+    --black: var(--ink);
+    --gray-500: var(--ink);
+    --gray-400: #666666;
+    --gray-300: #888888;
+    --base-teal: var(--purple);
+    --primary-light: var(--purple);
+    --accent: var(--purple);
+    --base-blue: var(--ink);
+    --font-display: 'DM Sans', system-ui, sans-serif;
+}
+
+body { color: var(--ink); background: var(--white); }
+
+h1, h2, h3, h4, h5, h6,
+.section-title, .hero-title, .pricing-title, .article-title, .post-card-title,
+.pricing-card-name, .timeline-label h3, .timeline-end strong {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+}
+
+.title-accent {
+    background: none;
+    -webkit-text-fill-color: var(--purple);
+    color: var(--purple);
+}
+
+/* Navigation */
+.nav, .nav.scrolled { background: rgba(255, 255, 255, 0.96); box-shadow: none; }
+.nav.scrolled { border-bottom: var(--line); }
+.logo-text-main { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.03em; }
+.nav-links a { color: #888888; font-weight: 500; }
+.nav-links a:hover { color: var(--ink); }
+
+/* Buttons: pills with a heavy outline */
+.btn {
+    border-radius: 100px;
+    border: var(--line);
+    font-weight: 700;
+    box-shadow: none;
+    transition: transform 0.2s var(--ease-out), background 0.2s, color 0.2s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-primary, .operators .btn-primary, .request-cta .btn-primary,
+.suppliers-cta-band .btn-primary, .grant-cta-band .btn-primary, .hero-apply-cta .btn-primary {
+    background: var(--ink);
+    color: #ffffff;
+    border-color: var(--ink);
+}
+.btn-primary:hover, .operators .btn-primary:hover { background: var(--ink); color: #ffffff; }
+.btn-secondary, .btn-nav { background: transparent; color: var(--ink); border: var(--line); }
+.btn-secondary:hover, .btn-nav:hover { background: var(--bg-lav); color: var(--ink); }
+
+/* Tags become pastel pills */
+.section-tag, .hero-eyebrow, .pricing-card-tag, .assay-type-tag, .post-card-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border: var(--line);
+    border-radius: 100px;
+    background: var(--bg-lav);
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-transform: none;
+}
+.hero-eyebrow::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #3fb36b;
+}
+.pricing-card-tag { background: var(--bg-yel); }
+
+/* Hero */
+.hero-bg { display: none; }
+.hero { background: var(--white); }
+.hero-title { line-height: 1.02; }
+.hero-subtitle { color: var(--gray-400); }
+.hero-highlights {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 620px;
+}
+.hero-highlights li {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--ink);
+    padding: 6px 14px;
+    border: var(--line);
+    border-radius: 100px;
+    background: var(--bg-lav);
+}
+.hero-highlights li:nth-child(2) { background: var(--bg-yel); }
+.hero-highlights li:nth-child(3) { background: var(--bg-grn); }
+.hero-highlights li:nth-child(4) { background: var(--bg-pnk); }
+.highlight-check { display: none; }
+
+/* Litmus strip sits inside an arch */
+.litmus-strip {
+    width: 230px;
+    padding: 72px 28px 28px;
+    gap: 10px;
+    background: var(--bg-lav);
+    border: var(--line);
+    border-radius: 300px 300px 10px 10px;
+    box-shadow: none;
+}
+.strip-segment {
+    width: 100%;
+    height: 36px;
+    border: var(--line);
+    border-radius: 100px;
+}
+.strip-segment:nth-child(1) { background: #ffd6d6; }
+.strip-segment:nth-child(2) { background: var(--bg-pch); }
+.strip-segment:nth-child(3) { background: var(--bg-yel); }
+.strip-segment:nth-child(4) { background: #eef7c9; }
+.strip-segment:nth-child(5) { background: var(--bg-grn); }
+.strip-segment:nth-child(6) { background: #d6ecff; }
+.strip-segment:nth-child(7) { background: #ffffff; }
+.hero-visual { margin-top: -230px; }
+
+/* Lab logos band */
+.lab-logos { background: var(--bg-off); border-top: var(--line); border-bottom: var(--line); }
+.lab-logos-label { font-family: var(--font-display); font-weight: 700; text-transform: none; letter-spacing: 0; color: #888888; }
+.lab-logo { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; color: var(--ink); opacity: 1; }
+
+/* Cards: outlined, pastel, no shadow */
+.problem-card, .related-card, .catalog-card, .pricing-card, .spec-card, .use-case-card,
+.post-card, .callout-card, .estimator, .trust-item, .agent-feature {
+    border: var(--line);
+    border-radius: 16px;
+    box-shadow: none;
+}
+.problem-card:hover, .related-card:hover, .pricing-card:hover, .use-case-card:hover, .post-card:hover {
+    transform: translateY(-3px);
+    box-shadow: none;
+}
+.problem { background: var(--bg-off); border-top: var(--line); border-bottom: var(--line); }
+.problem-card { border-radius: 200px 200px 16px 16px; padding-top: 4.5rem; }
+.problem-card:nth-child(3n+1) { background: var(--bg-lav); }
+.problem-card:nth-child(3n+2) { background: var(--bg-grn); }
+.problem-card:nth-child(3n) { background: var(--bg-pnk); }
+.problem-card h3 { font-weight: 800; }
+.problem-card p { color: var(--ink); }
+.problem-tag {
+    background: #ffffff;
+    color: var(--ink);
+    border: var(--line);
+    border-radius: 100px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    text-transform: none;
+    letter-spacing: 0;
+}
+.related-card:nth-child(4n+1), .catalog-card:nth-child(4n+1) { background: var(--bg-lav); }
+.related-card:nth-child(4n+2), .catalog-card:nth-child(4n+2) { background: var(--bg-grn); }
+.related-card:nth-child(4n+3), .catalog-card:nth-child(4n+3) { background: var(--bg-yel); }
+.related-card:nth-child(4n), .catalog-card:nth-child(4n) { background: var(--bg-pch); }
+
+/* Why Litmus: dark band in ink, pastel panel */
+.operators { background: var(--ink); }
+.operators .section-title { color: #ffffff; }
+.operators .section-tag { background: var(--bg-yel); }
+.operators-lead, .operators-benefits li { color: #d9d9d9; }
+.operators-benefits strong { color: #ffffff; }
+.benefit-check { color: #b3b3f0; }
+.operators .btn-primary { background: #ffffff; color: var(--ink); border-color: #ffffff; }
+.operators .btn-primary:hover { background: var(--bg-lav); color: var(--ink); }
+.operators-requirements {
+    background: var(--bg-lav);
+    border: 2px solid #ffffff;
+    border-radius: 24px;
+}
+.operators-requirements h4, .requirement strong { color: var(--ink); font-family: var(--font-display); font-weight: 800; }
+.operators-requirements p, .requirement p { color: var(--ink) !important; }
+.operators-requirements a { color: var(--ink) !important; }
+.requirement { border-color: rgba(29, 29, 29, 0.2); }
+
+/* Timeline: pill bars with pastel fills */
+.timeline-axis { border-bottom: var(--line); }
+.timeline-bar { border: var(--line); border-radius: 100px; background: var(--bg-lav); }
+.timeline-lane:nth-of-type(3) .timeline-bar { background: var(--bg-grn); }
+.timeline-bar-custom { background: var(--bg-pch); }
+.timeline-step { color: var(--ink); font-family: var(--font-display); font-weight: 700; }
+.timeline-step + .timeline-step { border-left: var(--line); }
+.timeline-note a { color: var(--purple); }
+
+/* Privacy + agent callout */
+.open-source-callout { background: var(--bg-yel); border: var(--line); border-radius: 16px; }
+.open-source-callout h3, .open-source-callout p { color: var(--ink); }
+
+/* Closing form */
+.waitlist { background: var(--bg-lav); border-top: var(--line); }
+.waitlist h2 { color: var(--ink); }
+.waitlist > .container > .waitlist-content > p, .waitlist-note, .waitlist-note a { color: #4a4a4a; }
+.waitlist-form input::placeholder { color: #8a8a8a; }
+.waitlist-form select option { background: #ffffff; color: var(--ink); }
+.waitlist-form input, .waitlist-form select {
+    border: var(--line);
+    border-radius: 100px;
+    background: #ffffff;
+    color: var(--ink);
+}
+
+/* Pricing estimator controls */
+.estimator { background: var(--bg-off); }
+.estimator-toggle { border: var(--line); border-radius: 100px; }
+.estimator-toggle button { border-radius: 100px; font-family: var(--font-display); font-weight: 700; }
+.estimator-toggle button[aria-pressed="true"] { background: var(--ink); color: #ffffff; }
+.estimator-count { border: var(--line); border-radius: 12px; }
+
+/* Footer */
+.footer { border-top: var(--line); }
+
+/* Mobile nav: keep logo and CTA on one line */
+@media (max-width: 640px) {
+  .logo, .logo-text { white-space: nowrap; flex-shrink: 0; }
+  .logo-text { font-size: 17px; }
+  .logo-mark { width: 22px; height: 22px; }
+  .nav-inner { gap: 10px; }
+  .btn-nav { padding: 7px 12px; font-size: 12px; white-space: nowrap; }
+}
