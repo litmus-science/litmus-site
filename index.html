@@ -324,6 +324,14 @@ section.band{background:var(--paper);border-top:1px solid var(--line);border-bot
 section.band .card{background:#fff}
 section.band .ipsec{background:none;border:0;padding:0;border-radius:0}
 section:has(>.wrap>.cta){padding-top:72px}
+
+/* IP section in green */
+section.ipgreen{background:var(--deep);color:#fff}
+section.ipgreen .sec-h{color:#fff}
+section.ipgreen .ipshield{color:var(--gold)}
+section.ipgreen .ipl p{color:rgba(255,255,255,.72)}
+section.ipgreen .ipsec{background:none;border:0;padding:0;border-radius:0}
+section.ipgreen .iprt{color:var(--ink);border-color:transparent;box-shadow:0 20px 50px rgba(0,0,0,.18)}
 </style>
 </head>
 <body>
@@ -480,7 +488,7 @@ results = run.<span class="k">wait</span>()   <span class="c"># K_D for every de
 </section>
 
 <!-- ============ IP ============ -->
-<section class="band">
+<section class="ipgreen">
   <div class="wrap">
     <div class="ipsec">
       <div class="ipl">
