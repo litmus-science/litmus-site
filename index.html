@@ -336,10 +336,10 @@ section.ipgreen{background:var(--deep);color:#fff}
 .cy-l b{font:400 22px var(--serif)}.cy-l small{font:11px var(--mono);color:var(--mute)}
 .cy-track{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .cy-ar{color:var(--mute);font-size:14px}
-.cy-chip{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;display:flex;flex-direction:column;gap:3px;min-width:150px}
+.cy-chip{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;display:flex;flex-direction:column;gap:3px;min-width:130px}
 .cy-st{display:flex;align-items:center;gap:6px;font:10px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
 .cy-st i{width:7px;height:7px;border-radius:50%}
-.cy-chip b{font-weight:500;font-size:13px}.cy-chip small{font:11px var(--mono);color:var(--mute)}
+.cy-chip b{font-weight:500;font-size:13px;display:flex;align-items:center;gap:7px}.cy-dot{width:7px;height:7px;border-radius:50%;flex:none}.cy-chip small{font:11px var(--mono);color:var(--mute)}
 .cy-kd{text-align:right;display:flex;flex-direction:column;gap:2px}.cy-kd b{font:400 26px var(--serif)}
 .cy-row.on .cy-kd b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .cy-link{padding:0 24px 0 194px}.cy-link span{display:inline-block;font:11px var(--mono);color:var(--accent);border-left:1px dashed var(--line);padding:4px 0 4px 12px}
@@ -438,12 +438,12 @@ section.ipgreen{background:var(--deep);color:#fff}
       <div class="card"><span class="n">03</span><h3>Inputs and outputs tracked</h3><p>Sequences, protocols and results are version-controlled, so every result traces back to what went in.</p></div>
     </div>
     <div class="tablecard cycles" style="margin-top:20px">
-      <div class="top">Program · 3 cycles across 5 labs <span>every input and result versioned</span></div>
-      <div class="cy-row"><div class="cy-l"><span>cycle_1</span><b>designs v1</b><small>96 sequences</small></div><div class="cy-track"><div class="cy-chip"><span class="cy-st"><i style="background:#e9c46a"></i>Expression</span><b>Expression lab 1</b><small>90 / 96 expressed</small></div><span class="cy-ar">→</span><div class="cy-chip"><span class="cy-st"><i style="background:#e8534a"></i>Binding</span><b>Binding lab 1</b><small>4 binders</small></div></div><div class="cy-kd"><span>best K<sub>D</sub></span><b>310 nM</b></div></div>
-      <div class="cy-link"><span>↻ model retrained on cycle_1 results → designs v2</span></div>
-      <div class="cy-row"><div class="cy-l"><span>cycle_2</span><b>designs v2</b><small>96 sequences</small></div><div class="cy-track"><div class="cy-chip"><span class="cy-st"><i style="background:#e9c46a"></i>Expression</span><b>Expression lab 2</b><small>93 / 96 expressed</small></div><span class="cy-ar">→</span><div class="cy-chip"><span class="cy-st"><i style="background:#e8534a"></i>Binding</span><b>Binding lab 2</b><small>11 binders</small></div></div><div class="cy-kd"><span>best K<sub>D</sub></span><b>41 nM</b></div></div>
-      <div class="cy-link"><span>↻ model retrained on cycle_1–2 results → designs v3</span></div>
-      <div class="cy-row on"><div class="cy-l"><span>cycle_3</span><b>designs v3</b><small>96 sequences</small></div><div class="cy-track"><div class="cy-chip"><span class="cy-st"><i style="background:#e9c46a"></i>Expression</span><b>Expression lab 1</b><small>94 / 96 expressed</small></div><span class="cy-ar">→</span><div class="cy-chip"><span class="cy-st"><i style="background:#e8534a"></i>Binding</span><b>Binding lab 2</b><small>23 binders</small></div><span class="cy-ar">→</span><div class="cy-chip"><span class="cy-st"><i style="background:#2a9d8f"></i>Stability</span><b>Stability lab 1</b><small>8 with Tm &gt; 65 °C</small></div></div><div class="cy-kd"><span>best K<sub>D</sub></span><b>4.2 nM</b></div></div>
+      <div class="top">3 cycles · 5 labs</div>
+      <div class="cy-row"><div class="cy-l"><span>cycle_1</span><b>designs v1</b></div><div class="cy-track"><div class="cy-chip"><b><i class="cy-dot" style="background:#e9c46a"></i>Expression lab 1</b><small>90/96</small></div><span class="cy-ar">→</span><div class="cy-chip"><b><i class="cy-dot" style="background:#e8534a"></i>Binding lab 1</b><small>4 hits</small></div></div><div class="cy-kd"><span>K<sub>D</sub></span><b>310 nM</b></div></div>
+      <div class="cy-link"><span>↻ retrain → v2</span></div>
+      <div class="cy-row"><div class="cy-l"><span>cycle_2</span><b>designs v2</b></div><div class="cy-track"><div class="cy-chip"><b><i class="cy-dot" style="background:#e9c46a"></i>Expression lab 2</b><small>93/96</small></div><span class="cy-ar">→</span><div class="cy-chip"><b><i class="cy-dot" style="background:#e8534a"></i>Binding lab 2</b><small>11 hits</small></div></div><div class="cy-kd"><span>K<sub>D</sub></span><b>41 nM</b></div></div>
+      <div class="cy-link"><span>↻ retrain → v3</span></div>
+      <div class="cy-row on"><div class="cy-l"><span>cycle_3</span><b>designs v3</b></div><div class="cy-track"><div class="cy-chip"><b><i class="cy-dot" style="background:#e9c46a"></i>Expression lab 1</b><small>94/96</small></div><span class="cy-ar">→</span><div class="cy-chip"><b><i class="cy-dot" style="background:#e8534a"></i>Binding lab 2</b><small>23 hits</small></div><span class="cy-ar">→</span><div class="cy-chip"><b><i class="cy-dot" style="background:#2a9d8f"></i>Stability lab 1</b><small>8 stable</small></div></div><div class="cy-kd"><span>K<sub>D</sub></span><b>4.2 nM</b></div></div>
     </div>
   </div>
 </section>
