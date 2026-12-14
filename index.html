@@ -138,7 +138,7 @@ section{padding:110px 0}
 .split .sec-h{margin-top:18px}
 
 /* numbered cards */
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:60px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;min-height:230px}
 .card .n{font:12px var(--mono);color:var(--mute)}
 .card h3{font-size:28px;margin-top:auto}
@@ -307,8 +307,17 @@ section:has(>.wrap>.cta){padding-top:0}
 /* footer links */
 .foot{flex-wrap:wrap;gap:12px 24px}.foot .fl{display:flex;gap:20px}.foot .fl a{color:inherit}.foot .fl a:hover{color:var(--ink)}
 
-/* IP note */
-.ipnote{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:#fff;opacity:.92}.ipnote svg{flex:none;color:var(--gold)}
+
+/* IP section */
+.ipsec{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:56px}
+.ipsec>*{min-width:0}
+.ipshield{width:44px;height:44px;color:var(--accent);margin-bottom:22px}
+.ipl p{color:var(--mute);margin-top:16px;font-size:17px;line-height:1.55;max-width:420px}
+.iprt{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ipbar{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line);font:12px var(--mono);color:var(--mute)}
+.iprow{display:flex;justify-content:space-between;gap:16px;padding:15px 20px;border-bottom:1px solid var(--line);font-size:14px}
+.iprow:last-child{border-bottom:0}.iprow span{color:var(--mute)}.iprow b{font-weight:500;text-align:right}.iprow b.no{color:var(--red)}
+@media (max-width:960px){.ipsec{grid-template-columns:1fr;gap:32px;padding:28px}}
 </style>
 </head>
 <body>
@@ -360,7 +369,6 @@ section:has(>.wrap>.cta){padding-top:0}
     <div>
       <h2 class="sec-h">A network of vetted labs that works like a single bench.</h2>
       <p class="sub">Stop chasing quotes, MSAs, NDAs, purchase orders and sample shipments across a dozen labs. Send your sequences once and get one dataset back.</p>
-        <p class="ipnote"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 1.5 2.5 3.5v4c0 3.4 2.3 6 5.5 7 3.2-1 5.5-3.6 5.5-7v-4z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m5.6 8 1.7 1.7 3.2-3.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Your sequences, results and IP stay yours. We never sell or share them.</p>
       <div class="ctas"><a class="btn light" href="https://platform.litmus.science/intake">Start an experiment <span class="g"></span></a></div>
     </div>
     <div class="vlabs"><figure class="vlab"><svg viewBox="0 0 56 56"><path d="M6 46c10 0 12-32 28-34 8-1 12 0 16 0" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="34" cy="12" r="4.5" fill="#e8534a"/></svg><figcaption>Binding lab 1</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><path d="M22 6h12M24 6v14L10 44a4 4 0 0 0 4 6h28a4 4 0 0 0 4-6L32 20V6" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M14 38h28l3 6a3 3 0 0 1-3 4H14a3 3 0 0 1-3-4z" fill="#f4a261"/></svg><figcaption>Expression lab 1</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><path d="M18 6c0 12 20 12 20 22s-20 10-20 22M38 6c0 12-20 12-20 22s20 10 20 22" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M21 14h14M21 42h14" stroke="#e9c46a" stroke-width="2.2" stroke-linecap="round"/></svg><figcaption>Gene synthesis 1</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><ellipse cx="28" cy="28" rx="21" ry="17" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="23" cy="27" r="7" fill="#2a9d8f"/><circle cx="38" cy="20" r="2" fill="#fff"/><circle cx="37" cy="36" r="2" fill="#fff"/></svg><figcaption>Cell assay lab 1</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><path d="M28 6v28" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M23 10a5 5 0 0 1 10 0v24" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="28" cy="42" r="8" fill="#e9c46a"/><path d="M38 14h6M38 22h6" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><figcaption>Stability lab 1</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><path d="M6 46c10 0 12-32 28-34 8-1 12 0 16 0" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="34" cy="12" r="4.5" fill="#e8534a"/></svg><figcaption>Binding lab 2</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><path d="M14 8h28M18 8v36a6 6 0 0 0 6 6h8a6 6 0 0 0 6-6V8" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M18 32h20v12a6 6 0 0 1-6 6h-8a6 6 0 0 1-6-6z" fill="#ec7357"/></svg><figcaption>ADME lab 1</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><path d="M28 50V30M28 30L14 12M28 30l14-18" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M10 16l6-6M46 16l-6-6" stroke="#a8c48a" stroke-width="3" stroke-linecap="round"/></svg><figcaption>Antibody lab 1</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><path d="M22 6h12M24 6v14L10 44a4 4 0 0 0 4 6h28a4 4 0 0 0 4-6L32 20V6" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M14 38h28l3 6a3 3 0 0 1-3 4H14a3 3 0 0 1-3-4z" fill="#f4a261"/></svg><figcaption>Expression lab 2</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><path d="M6 48h44" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M12 48V36M20 48V24M28 48V8M36 48V28M44 48V40" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M28 48V8" stroke="#e8534a" stroke-width="2.6" stroke-linecap="round"/></svg><figcaption>QC lab 1</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><path d="M28 8l17 10v20L28 48 11 38V18z" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="28" cy="28" r="6" fill="#2a9d8f"/><path d="M28 8v14M45 38l-12-7M11 38l12-7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><figcaption>Structure lab 1</figcaption></figure><figure class="vlab"><svg viewBox="0 0 56 56"><ellipse cx="28" cy="28" rx="21" ry="17" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="23" cy="27" r="7" fill="#2a9d8f"/><circle cx="38" cy="20" r="2" fill="#fff"/><circle cx="37" cy="36" r="2" fill="#fff"/></svg><figcaption>Cell assay lab 2</figcaption></figure></div>
@@ -403,7 +411,27 @@ section:has(>.wrap>.cta){padding-top:0}
       <div class="card"><span class="n">01</span><h3>Published prices</h3><p>From $60 per design. No minimum order, no sales call.</p></div>
       <div class="card"><span class="n">02</span><h3>Pipelines, not assays</h3><p>Chain expression, binding, stability and function in one order.</p></div>
       <div class="card"><span class="n">03</span><h3>Model-ready data</h3><p>Every design comes back structured, negatives included.</p></div>
-      <div class="card"><span class="n">04</span><h3>Your IP stays yours</h3><p>We never sell or share your designs or data. Results and IP belong to you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IP ============ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="ipsec">
+      <div class="ipl">
+        <svg class="ipshield" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 7 10v12c0 10.5 7 18.6 17 22 10-3.4 17-11.5 17-22V10z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m16.5 24 5.2 5.2 9.8-10.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h2 class="sec-h">Your IP stays yours.</h2>
+        <p>Sequences, protocols and results stay private and yours, by default, at every lab in the network.</p>
+      </div>
+      <div class="iprt">
+        <div class="ipbar"><span>design_017 · data rights</span><span class="pill ok">private</span></div>
+        <div class="iprow"><span>Owner</span><b>You</b></div>
+        <div class="iprow"><span>Sequences</span><b>Private to your workspace</b></div>
+        <div class="iprow"><span>Results &amp; IP</span><b>Yours</b></div>
+        <div class="iprow"><span>Sold or shared</span><b class="no">Never</b></div>
+        <div class="iprow"><span>Used to train models</span><b class="no">Never without your say-so</b></div>
+      </div>
     </div>
   </div>
 </section>
