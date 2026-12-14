@@ -326,6 +326,24 @@ section.ipgreen{background:var(--deep);color:#fff}
 .hgrid p{font-size:19px;max-width:520px;margin:26px 0 34px}
 .hgrid .ctas .btn{font-size:16px;padding:16px 28px}
 @media (max-width:960px){.hgrid h1{font-size:60px}.hgrid p{font-size:17px}.hgrid .ctas{flex-wrap:wrap}.hgrid .ctas .btn{font-size:15px;padding:14px 22px}}
+
+/* cycles panel */
+.cycles{padding-bottom:10px}
+.cycles .top{border-bottom:1px solid var(--line)}
+.cy-row{display:grid;grid-template-columns:150px 1fr 110px;gap:20px;align-items:center;padding:18px 24px}
+.cy-row.on{background:var(--paper)}
+.cy-l{display:flex;flex-direction:column;gap:3px}.cy-l span,.cy-kd span{font:11px var(--mono);color:var(--mute)}
+.cy-l b{font:400 22px var(--serif)}.cy-l small{font:11px var(--mono);color:var(--mute)}
+.cy-track{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cy-ar{color:var(--mute);font-size:14px}
+.cy-chip{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;display:flex;flex-direction:column;gap:3px;min-width:150px}
+.cy-st{display:flex;align-items:center;gap:6px;font:10px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.cy-st i{width:7px;height:7px;border-radius:50%}
+.cy-chip b{font-weight:500;font-size:13px}.cy-chip small{font:11px var(--mono);color:var(--mute)}
+.cy-kd{text-align:right;display:flex;flex-direction:column;gap:2px}.cy-kd b{font:400 26px var(--serif)}
+.cy-row.on .cy-kd b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cy-link{padding:0 24px 0 194px}.cy-link span{display:inline-block;font:11px var(--mono);color:var(--accent);border-left:1px dashed var(--line);padding:4px 0 4px 12px}
+@media (max-width:960px){.cy-row{grid-template-columns:1fr auto;gap:12px;padding:16px}.cy-track{grid-column:1/-1;grid-row:2}.cy-chip{min-width:0;flex:1 1 130px}.cy-ar{display:none}.cy-link{padding:0 16px}}
 </style>
 </head>
 <body>
@@ -419,35 +437,13 @@ section.ipgreen{background:var(--deep);color:#fff}
       <div class="card"><span class="n">02</span><h3>Pipelines, not assays</h3><p>Chain expression, binding, stability and function in one order.</p></div>
       <div class="card"><span class="n">03</span><h3>Inputs and outputs tracked</h3><p>Sequences, protocols and results are version-controlled, so every result traces back to what went in.</p></div>
     </div>
-    <div class="tablecard" style="margin-top:20px">
-      <div class="hist">
-        <div class="rounds">
-          <a class="rnd"><span>round_1</span><b>310 nM</b><small>4 / 96 binders</small></a>
-          <a class="rnd"><span>round_2</span><b>41 nM</b><small>11 / 96 binders</small></a>
-          <a class="rnd on"><span>round_3</span><b>4.2 nM</b><small>23 / 96 binders</small></a>
-        </div>
-        <div class="spark">
-          <span class="lbl">Best K<sub>D</sub> by round</span>
-          <svg viewBox="0 0 300 110" fill="none">
-            <defs><linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#e8534a"/><stop offset=".5" stop-color="#e9c46a"/><stop offset="1" stop-color="#2a9d8f"/></linearGradient>
-            <linearGradient id="spf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c46a" stop-opacity=".25"/><stop offset="1" stop-color="#e9c46a" stop-opacity="0"/></linearGradient></defs>
-            <line x1="20" y1="95" x2="290" y2="95" stroke="#ece6d8"/>
-            <path d="M30 20 C 80 30, 110 52, 155 58 S 240 84, 280 88 L280 95 L30 95Z" fill="url(#spf)"/>
-            <path d="M30 20 C 80 30, 110 52, 155 58 S 240 84, 280 88" stroke="url(#sp)" stroke-width="3"/>
-            <g fill="#fff" stroke="#222" stroke-width="1.5"><circle cx="30" cy="20" r="4.5"/><circle cx="155" cy="58" r="4.5"/><circle cx="280" cy="88" r="5.5" fill="#2a9d8f" stroke="#fff" stroke-width="2"/></g>
-            <g font-family="IBM Plex Mono, monospace" font-size="9" fill="#6f6f68"><text x="30" y="108" text-anchor="middle">r1</text><text x="155" y="108" text-anchor="middle">r2</text><text x="280" y="108" text-anchor="middle">r3</text></g>
-          </svg>
-        </div>
-      </div>
-      <div class="top">round_3 · Summary <span>results.json · results.csv</span></div>
-      <table>
-        <tr><th>#</th><th>Design</th><th>K<sub>D</sub></th><th>Tm</th><th>Call</th></tr>
-        <tr><td>1</td><td>design_017<small>VHH · 124 aa</small></td><td><span class="kd"><i style="width:90px"></i>4.2 nM</span></td><td>71 °C</td><td><span class="pill ok">advance</span></td></tr>
-        <tr><td>2</td><td>design_052<small>VHH · 119 aa</small></td><td><span class="kd"><i style="width:62px"></i>38 nM</span></td><td>66 °C</td><td><span class="pill ok">advance</span></td></tr>
-        <tr><td>3</td><td>design_088<small>minibinder · 64 aa</small></td><td><span class="kd"><i style="width:34px"></i>210 nM</span></td><td>58 °C</td><td><span class="pill ok">binder</span></td></tr>
-        <tr><td>4</td><td>design_093<small>minibinder · 61 aa</small></td><td>—</td><td>49 °C</td><td><span class="pill no">no binding</span></td></tr>
-        <tr><td>5</td><td>design_101<small>VHH · 127 aa</small></td><td>—</td><td>—</td><td><span class="pill no">no expression</span></td></tr>
-      </table>
+    <div class="tablecard cycles" style="margin-top:20px">
+      <div class="top">Program · 3 cycles across 5 labs <span>every input and result versioned</span></div>
+      <div class="cy-row"><div class="cy-l"><span>cycle_1</span><b>designs v1</b><small>96 sequences</small></div><div class="cy-track"><div class="cy-chip"><span class="cy-st"><i style="background:#e9c46a"></i>Expression</span><b>Expression lab 1</b><small>90 / 96 expressed</small></div><span class="cy-ar">→</span><div class="cy-chip"><span class="cy-st"><i style="background:#e8534a"></i>Binding</span><b>Binding lab 1</b><small>4 binders</small></div></div><div class="cy-kd"><span>best K<sub>D</sub></span><b>310 nM</b></div></div>
+      <div class="cy-link"><span>↻ model retrained on cycle_1 results → designs v2</span></div>
+      <div class="cy-row"><div class="cy-l"><span>cycle_2</span><b>designs v2</b><small>96 sequences</small></div><div class="cy-track"><div class="cy-chip"><span class="cy-st"><i style="background:#e9c46a"></i>Expression</span><b>Expression lab 2</b><small>93 / 96 expressed</small></div><span class="cy-ar">→</span><div class="cy-chip"><span class="cy-st"><i style="background:#e8534a"></i>Binding</span><b>Binding lab 2</b><small>11 binders</small></div></div><div class="cy-kd"><span>best K<sub>D</sub></span><b>41 nM</b></div></div>
+      <div class="cy-link"><span>↻ model retrained on cycle_1–2 results → designs v3</span></div>
+      <div class="cy-row on"><div class="cy-l"><span>cycle_3</span><b>designs v3</b><small>96 sequences</small></div><div class="cy-track"><div class="cy-chip"><span class="cy-st"><i style="background:#e9c46a"></i>Expression</span><b>Expression lab 1</b><small>94 / 96 expressed</small></div><span class="cy-ar">→</span><div class="cy-chip"><span class="cy-st"><i style="background:#e8534a"></i>Binding</span><b>Binding lab 2</b><small>23 binders</small></div><span class="cy-ar">→</span><div class="cy-chip"><span class="cy-st"><i style="background:#2a9d8f"></i>Stability</span><b>Stability lab 1</b><small>8 with Tm &gt; 65 °C</small></div></div><div class="cy-kd"><span>best K<sub>D</sub></span><b>4.2 nM</b></div></div>
     </div>
   </div>
 </section>
