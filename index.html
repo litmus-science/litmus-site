@@ -318,6 +318,12 @@ section:has(>.wrap>.cta){padding-top:0}
 .iprow{display:flex;justify-content:space-between;gap:16px;padding:15px 20px;border-bottom:1px solid var(--line);font-size:14px}
 .iprow:last-child{border-bottom:0}.iprow span{color:var(--mute)}.iprow b{font-weight:500;text-align:right}.iprow b.no{color:var(--red)}
 @media (max-width:960px){.ipsec{grid-template-columns:1fr;gap:32px;padding:28px}}
+
+/* section separation */
+section.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+section.band .card{background:#fff}
+section.band .ipsec{background:none;border:0;padding:0;border-radius:0}
+section:has(>.wrap>.cta){padding-top:72px}
 </style>
 </head>
 <body>
@@ -401,8 +407,7 @@ section:has(>.wrap>.cta){padding-top:0}
 </section>
 
 <!-- ============ VALUE ============ -->
-<section style="padding-top:0">
-  <div class="rule" style="margin-bottom:90px"><i></i></div>
+<section class="band">
   <div class="wrap">
     <div class="split">
       <div><h2 class="sec-h">AI-ready lab as a service</h2></div>
@@ -416,7 +421,7 @@ section:has(>.wrap>.cta){padding-top:0}
 </section>
 
 <!-- ============ RESULTS + HISTORY ============ -->
-<section style="padding-top:0">
+<section>
   <div class="wrap">
     <div class="split">
       <div><h2 class="sec-h">Track metadata for every experiment</h2></div>
@@ -475,7 +480,7 @@ results = run.<span class="k">wait</span>()   <span class="c"># K_D for every de
 </section>
 
 <!-- ============ IP ============ -->
-<section style="padding-top:0">
+<section class="band">
   <div class="wrap">
     <div class="ipsec">
       <div class="ipl">
