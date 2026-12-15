@@ -56,10 +56,8 @@
     <link rel="icon" type="image/svg+xml" href="../favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="../assays/assay.css">
-    <link rel="stylesheet" href="blog.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="blog.css?v=2">
 
     <!-- PostHog -->
     <script>
@@ -72,21 +70,10 @@
     </script>
 </head>
 <body>
-    <nav class="nav" aria-label="Main navigation">
-        <div class="nav-inner">
-            <a href="../" class="logo">
-                <span class="logo-mark"></span>
-                <span class="logo-text"><span class="logo-text-main">Litmus</span> <span class="logo-text-sub">Science</span></span>
-            </a>
-            <div class="nav-links">
-                <a href="../#how-it-works">How It Works</a>
-                <a href="../assays/">Catalog</a>
-                <a href="../pricing/">Pricing</a>
-                <a href="../suppliers/">Suppliers</a>
-                <a href="./">Blog</a>
-            </div>
-            <a href="../#contact" class="btn btn-nav">Get in Touch</a>
-        </div>
+    <nav aria-label="Main navigation">
+      <a class="logo" href="/"><i></i>LITMUS</a>
+      <div class="links"><a href="/pipelines/">Pipelines</a><a href="/catalog/">Catalog</a><a href="/pricing/">Pricing</a><a href="/blog/" class="on">Blog</a></div>
+      <div class="navr"><a class="si" href="https://platform.litmus.science/login">Sign in</a><a class="btn" href="https://platform.litmus.science/intake">Start an experiment <span class="g"></span></a></div>
     </nav>
 
     <main>
@@ -250,44 +237,10 @@
         </article>
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="../" class="logo">
-                        <span class="logo-mark"></span>
-                        <span class="logo-text"><span class="logo-text-main">Litmus</span> <span class="logo-text-sub">Science</span></span>
-                    </a>
-                    <p>Lab execution for AI-driven science.</p>
-                </div>
-                <div class="footer-links">
-                    <h5>Platform</h5>
-                    <a href="../#how-it-works">How It Works</a>
-                    <a href="/thesis/">Our Thesis</a>
-                    <a href="../#for-founders">For Founders &amp; PIs</a>
-                    <a href="../#ip-control">IP &amp; Privacy</a>
-                    <a href="../suppliers/">Become a CRO provider</a>
-                    <a href="../pricing/">Pricing</a>
-                    <a href="/blog/">Blog</a>
-                </div>
-                <div class="footer-links">
-                    <h5>Developers</h5>
-                    <a href="https://platform.litmus.science/docs/mcp" rel="noopener noreferrer">Documentation</a>
-                    <a href="https://github.com/litmus-science/litmus-mcp" rel="noopener noreferrer">MCP Server</a>
-                    <a href="https://github.com/litmus-science" rel="noopener noreferrer">GitHub</a>
-                </div>
-                <div class="footer-links">
-                    <h5>Legal</h5>
-                    <a href="../privacy.html">Privacy Policy</a>
-                    <a href="../terms.html">Terms of Service</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Litmus Science. All rights reserved.</p>
-            </div>
-        </div>
+    <footer>
+      <div class="wrap">
+        <div class="foot"><span>© 2026 Litmus Science, Inc.</span><span class="fl"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:hello@litmus.science">Contact</a></span><span>The distributed wet-lab for computational teams</span></div>
+      </div>
     </footer>
-
-    <script src="../main.js"></script>
 </body>
 </html>
