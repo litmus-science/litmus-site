@@ -332,6 +332,11 @@ section:has(>.wrap>.cta){padding-top:0}
 
 /* footer links */
 .foot{flex-wrap:wrap;gap:12px 24px}.foot .fl{display:flex;gap:20px}.foot .fl a{color:inherit}.foot .fl a:hover{color:var(--ink)}
+
+/* frozen top nav */
+body{padding-top:72px}[id]{scroll-margin-top:90px}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((100% - 1100px)/2));background:rgba(246,242,231,.9);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(220,214,198,.7)}
+@media (max-width:960px){body{padding-top:64px}nav{padding:12px 22px}}
 </style></head>
 <body>
 
