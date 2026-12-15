@@ -359,6 +359,15 @@ section:has(>.wrap>.cta){padding-top:0}
 body{padding-top:72px}[id]{scroll-margin-top:90px}
 nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((100% - 1100px)/2));background:rgba(246,242,231,.9);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(220,214,198,.7)}
 @media (max-width:960px){body{padding-top:64px}nav{padding:12px 22px}}
+
+/* peptide/protein highlights */
+.pp{font:normal 10px var(--mono);color:var(--accent);border:1px solid rgba(31,107,96,.35);border-radius:99px;padding:1px 7px;margin-left:8px;white-space:nowrap;vertical-align:2px}
+.sl .xn{display:block;margin-top:10px;font-size:12px;line-height:1.5;color:var(--mute)}
+.plist li.xref{background:rgba(31,107,96,.06);border-radius:10px;padding-left:14px;padding-right:14px;border-bottom:0;margin-top:8px}
+.plist li.xref .it{font-size:13px}.plist li.xref .u a{color:var(--accent);border-bottom:1px solid rgba(31,107,96,.35)}
+.plist li.xref .pr{color:var(--accent);font-size:16px}
+.plist li.xref{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.plist li.xref .it{flex:1 1 280px}.plist li.xref .u{white-space:nowrap;grid-row:auto}
+@media (max-width:960px){.plist li.xref .u{white-space:normal;flex-basis:100%;order:3}.plist li.xref .pr{margin-left:auto}}
 </style>
 </head>
 <body>
@@ -408,15 +417,15 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((
     <h3>Developability</h3><p>Will it behave. Add to any binding order, same material.</p>
     <span class="tat"><i></i>3–14 days</span>
   </div>
-  <ul class="plist"><li><span class="it">Tm, nanoDSF</span><span class="u">add-on · 384+ designs</span><span class="pr"><span class="fr">from</span> <b>$30</b></span></li><li><span class="it">Tm + aggregation, DSF + DLS</span><span class="u">add-on</span><span class="pr"><span class="fr">from</span> <b>$50</b></span></li><li><span class="it">Aggregation, SEC</span><span class="u">add-on</span><span class="pr"><span class="fr">from</span> <b>$15</b></span></li><li><span class="it">Hydrophobicity, HIC</span><span class="u">add-on</span><span class="pr"><span class="fr">from</span> <b>$80</b></span></li><li><span class="it">Polyreactivity</span><span class="u">add-on</span><span class="pr"><b class="q">Quoted</b></span></li></ul>
+  <ul class="plist"><li><span class="it">Tm, nanoDSF<em class="pp">peptide · protein</em></span><span class="u">add-on · 384+ designs</span><span class="pr"><span class="fr">from</span> <b>$30</b></span></li><li><span class="it">Tm + aggregation, DSF + DLS<em class="pp">peptide · protein</em></span><span class="u">add-on</span><span class="pr"><span class="fr">from</span> <b>$50</b></span></li><li><span class="it">Aggregation, SEC<em class="pp">peptide · protein</em></span><span class="u">add-on</span><span class="pr"><span class="fr">from</span> <b>$15</b></span></li><li><span class="it">Hydrophobicity, HIC<em class="pp">peptide · protein</em></span><span class="u">add-on</span><span class="pr"><span class="fr">from</span> <b>$80</b></span></li><li><span class="it">Polyreactivity</span><span class="u">add-on</span><span class="pr"><b class="q">Quoted</b></span></li></ul>
 </div>
 <div class="stg" id="cellular">
   <div class="sl">
     <div class="vcard"><svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid slice" fill="none"><path d="M20 150 C 120 150, 150 146, 180 96 C 210 46, 240 36, 345 34" stroke="#2a9d8f" stroke-width="3.5"/><g fill="#222"><circle cx="60" cy="149" r="3.5"/><circle cx="110" cy="146" r="3.5"/><circle cx="150" cy="128" r="3.5"/><circle cx="178" cy="98" r="3.5"/><circle cx="208" cy="58" r="3.5"/><circle cx="250" cy="40" r="3.5"/><circle cx="305" cy="35" r="3.5"/></g><text x="24" y="40" font-family="IBM Plex Mono, monospace" font-size="11" fill="#222">EC50 1.8 nM</text></svg></div>
-    <h3>Cellular</h3><p>Does it work in cells. Run on the designs that passed.</p>
+    <h3>Cellular</h3><p>Receptor, ligand or pathway activation and inhibition, with viability counter-screens. Run on the designs that passed.<span class="xn">Target engagement and selectivity panels are for intracellular targets, like cell-penetrating or macrocyclic peptides and degraders.</span></p>
     <span class="tat"><i></i>~3 weeks</span>
   </div>
-  <ul class="plist"><li><span class="it">Potency IC<sub>50</sub></span><span class="u">per cell line · 24+ designs</span><span class="pr"><span class="fr">from</span> <b>$485</b></span></li><li><span class="it">Target engagement</span><span class="u">per target · 24+ designs</span><span class="pr"><span class="fr">from</span> <b>$970</b></span></li><li><span class="it">Pathway IC<sub>50</sub></span><span class="u">per target · 24+ designs</span><span class="pr"><span class="fr">from</span> <b>$745</b></span></li><li><span class="it">Selectivity, 192 targets</span><span class="u">per design · 24+ designs</span><span class="pr"><span class="fr">from</span> <b>$10,820</b></span></li><li><span class="it">Phenotypic / Cell Painting</span><span class="u">per design · turnaround quoted</span><span class="pr"><b class="q">Quoted</b></span></li></ul>
+  <ul class="plist"><li><span class="it">Potency IC<sub>50</sub>, proliferation</span><span class="u">per cell line · 24+ designs</span><span class="pr"><span class="fr">from</span> <b>$485</b></span></li><li><span class="it">Target engagement</span><span class="u">per target · 24+ designs</span><span class="pr"><span class="fr">from</span> <b>$970</b></span></li><li><span class="it">Pathway IC<sub>50</sub>, phosphorylation</span><span class="u">per target · 24+ designs</span><span class="pr"><span class="fr">from</span> <b>$745</b></span></li><li><span class="it">Selectivity, 192 targets</span><span class="u">per design · 24+ designs</span><span class="pr"><span class="fr">from</span> <b>$10,820</b></span></li><li><span class="it">Phenotypic / Cell Painting</span><span class="u">per design · turnaround quoted</span><span class="pr"><b class="q">Quoted</b></span></li><li class="xref"><span class="it">Peptide or protein lead? Check stability and liabilities alongside cell assays.</span><span class="u"><a href="#developability">Tm · aggregation · HIC</a> · <a href="#adme">peptide liability</a></span></li></ul>
 </div>
 <div class="stg" id="adme">
   <div class="sl">
@@ -424,7 +433,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((
     <h3>ADME</h3><p>Is it drug-like. Stability, permeability and metabolism.</p>
     <span class="tat"><i></i>1–4 weeks</span>
   </div>
-  <ul class="plist"><li><span class="it">Stability &amp; permeability panel</span><span class="u">per design</span><span class="pr"><span class="fr">from</span> <b>$60</b></span></li><li><span class="it">CYP inhibition, 5 isoforms</span><span class="u">per design</span><span class="pr"><span class="fr">from</span> <b>$520</b></span></li><li><span class="it">Metabolite ID</span><span class="u">per species</span><span class="pr"><span class="fr">from</span> <b>$1,850</b></span></li><li><span class="it">Peptide liability</span><span class="u">per design</span><span class="pr"><b class="q">Quoted</b></span></li></ul>
+  <ul class="plist"><li><span class="it">Stability &amp; permeability panel</span><span class="u">per design</span><span class="pr"><span class="fr">from</span> <b>$60</b></span></li><li><span class="it">CYP inhibition, 5 isoforms</span><span class="u">per design</span><span class="pr"><span class="fr">from</span> <b>$520</b></span></li><li><span class="it">Metabolite ID</span><span class="u">per species</span><span class="pr"><span class="fr">from</span> <b>$1,850</b></span></li><li><span class="it">Peptide liability<em class="pp">peptide · protein</em></span><span class="u">per design</span><span class="pr"><b class="q">Quoted</b></span></li></ul>
 </div>
 <div class="stg" id="qc">
   <div class="sl">
