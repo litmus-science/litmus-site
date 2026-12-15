@@ -375,8 +375,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((
       </div>
       <div class="out">
         <span class="lbl">Your binding order</span>
-        <div class="total" id="total">$9,600</div>
-        <div class="per" id="per">$100 / design</div>
+        <div class="total" id="total">$10,560</div>
+        <div class="per" id="per">$110 / design</div>
         <div class="meta">
           <div><span>Data in</span><b id="tat">from 5 business days</b></div>
           <div><span>Target</span><b>1, you supply</b></div>
@@ -399,7 +399,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((
   <div class="wrap">
     <h2 class="sec-h" style="text-align:left">Pipelines</h2>
     <div class="pipes">
-      <div class="pipe"><span class="st">Live</span><h3>Sequence → Binding</h3><ul><li>Expression</li><li>BLI / SPR, 5 point</li><li>Binder calls + K<sub>D</sub></li></ul><div class="pr"><small>from</small><b>$100</b><small>/ design</small><div class="t">from 5 business days BLI · 1–4 weeks SPR</div></div></div>
+      <div class="pipe"><span class="st">Live</span><h3>Sequence → Binding</h3><ul><li>Expression</li><li>BLI / SPR, 5 point</li><li>Binder calls + K<sub>D</sub></li></ul><div class="pr"><small>from</small><b>$110</b><small>/ design</small><div class="t">from 5 business days BLI · 1–4 weeks SPR</div></div></div>
       <div class="pipe"><span class="st">&nbsp;</span><h3>Sequence → Developable lead</h3><ul><li>Everything in Binding</li><li>+ Tm, SEC</li><li>+ Non-specific binding</li></ul><div class="pr"><small>from</small><b>$225</b><small>/ design</small><div class="t">~3 weeks</div></div></div>
       <div class="pipe"><span class="st">&nbsp;</span><h3>Binding → Function</h3><ul><li>Only designs that passed</li><li>Cellular IC<sub>50</sub></li><li>Per cell line</li></ul><div class="pr"><small>from</small><b>$485</b><small>/ design, per cell line</small><div class="t">~3 weeks</div></div></div>
       <div class="pipe q"><span class="st">Custom</span><h3>Your pipeline</h3><ul><li>Any stages, any order</li><li>One contract</li><li>One data format</li></ul><div class="pr"><b style="margin-left:0">Quoted</b><div class="t">48 h to a quote · 2 weeks to lab start</div></div></div>
@@ -428,9 +428,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((
 const N=[1,24,48,96,192,384,768];
 // Litmus price per design by tier: [price, turnaround]. Tiers 1–23, 24–95, 96–383, 384+.
 const tier=n=>n<24?0:n<96?1:n<384?2:3;
-const P={BLI:{ht:[[245,'~2 weeks'],[155,'from 5 business days'],[100,'from 5 business days'],[100,'from 5 business days']]},
-         SPR:{ht:[[225,'~2 weeks'],[145,'7–10 days'],[140,'3–4 weeks'],[135,'3–4 weeks']],
-              fast:[[225,'~2 weeks'],[145,'7–10 days'],[145,'7–10 days'],[145,'7–10 days']]}};
+const P={BLI:{ht:[[265,'~2 weeks'],[170,'from 5 business days'],[110,'from 5 business days'],[110,'from 5 business days']]},
+         SPR:{ht:[[245,'~2 weeks'],[160,'7–10 days'],[150,'3–4 weeks'],[145,'3–4 weeks']],
+              fast:[[245,'~2 weeks'],[160,'7–10 days'],[160,'7–10 days'],[160,'7–10 days']]}};
 P.BLI.fast=P.BLI.ht;
 const TM=[45,45,35,30];
 let lane='ht',read='BLI';
