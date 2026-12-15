@@ -278,7 +278,8 @@ footer{padding:60px 0 0;overflow:hidden}
 .wm.any{font:12px var(--mono);font-weight:400;letter-spacing:0;color:rgba(255,255,255,.55);border:1px dashed rgba(255,255,255,.3);border-radius:999px;padding:5px 12px}
 
 .phero{padding:150px 0 40px;text-align:center}
-.phero h1{font-size:clamp(46px,6.4vw,84px);margin-bottom:56px}
+.phero h1{font-size:clamp(46px,6.4vw,84px);margin-bottom:18px}
+.psub{color:var(--mute);font-size:17px;line-height:1.5;max-width:520px;margin:0 auto 52px}
 .est{display:grid;grid-template-columns:1.25fr 1fr;background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;text-align:left;box-shadow:0 30px 60px -40px rgba(31,107,96,.35)}
 .ctl{padding:38px 40px}
 .grp{margin-bottom:30px}
@@ -292,6 +293,7 @@ input[type=range]{width:100%;margin:18px 0 6px;accent-color:var(--accent)}
 .seg button.on,.adds button.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .seg button.on small{color:rgba(255,255,255,.7)}
 .seg button:disabled{opacity:.35;cursor:not-allowed}
+.hint{font:11px var(--mono);color:var(--mute);margin-top:8px;min-height:0}.hint:empty{display:none}
 .adds{display:flex;gap:8px;flex-wrap:wrap}
 .out{background:var(--deep);color:#fff;padding:38px 40px;display:flex;flex-direction:column}
 .out .lbl{font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6)}
@@ -351,7 +353,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((
     </nav>
 <div class="wrap">
   <div class="phero">
-    <h1>Know the price<br><em>before you order.</em></h1>
+    <h1>Get the best price<br><em>for your experiment.</em></h1>
+    <p class="psub">We've vetted options across CROs and academic cores, so you don't have to.</p>
     <div class="est">
       <div class="ctl">
         <div class="grp">
@@ -361,12 +364,17 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((
           <div class="ticks"><span>1</span><span>24</span><span>48</span><span>96</span><span>192</span><span>384</span><span>768</span></div>
         </div>
         <div class="grp">
-          <label>Speed</label>
-          <div class="seg" id="lane"><button data-v="fast">Fast</button><button data-v="ht" class="on">High-throughput</button></div>
-        </div>
-        <div class="grp">
           <label>Readout</label>
           <div class="seg" id="read"><button data-v="BLI" class="on">BLI</button><button data-v="SPR">SPR</button></div>
+        </div>
+        <div class="grp">
+          <label>Measurement</label>
+          <div class="seg" id="meas"><button data-v="aff" class="on">Affinity <small>3 point</small></button><button data-v="kin">Kinetics <small>5 point</small></button></div>
+          <div class="hint" id="measHint"></div>
+        </div>
+        <div class="grp">
+          <label>Speed</label>
+          <div class="seg" id="lane"><button data-v="ht" class="on">High-throughput <small></small></button><button data-v="fast">Fast <small></small></button></div>
         </div>
         <div class="grp" style="margin-bottom:0">
           <label>Add developability</label>
@@ -375,10 +383,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((
       </div>
       <div class="out">
         <span class="lbl">Your binding order</span>
-        <div class="total" id="total">$10,560</div>
-        <div class="per" id="per">$110 / design</div>
+        <div class="total" id="total">$8,160</div>
+        <div class="per" id="per">$85 / design</div>
         <div class="meta">
-          <div><span>Data in</span><b id="tat">from 5 business days</b></div>
+          <div><span>Data in</span><b id="tat">7–12 days</b></div>
           <div><span>Target</span><b>1, you supply</b></div>
           <div><span>Included</span><b>Expression · K<sub>D</sub> · setup fees</b></div>
         </div>
@@ -399,7 +407,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((
   <div class="wrap">
     <h2 class="sec-h" style="text-align:left">Pipelines</h2>
     <div class="pipes">
-      <div class="pipe"><span class="st">Live</span><h3>Sequence → Binding</h3><ul><li>Expression</li><li>BLI / SPR, 5 point</li><li>Binder calls + K<sub>D</sub></li></ul><div class="pr"><small>from</small><b>$110</b><small>/ design</small><div class="t">from 5 business days BLI · 1–4 weeks SPR</div></div></div>
+      <div class="pipe"><span class="st">Live</span><h3>Sequence → Binding</h3><ul><li>Expression</li><li>BLI or SPR · affinity or kinetics</li><li>Binder calls + K<sub>D</sub></li></ul><div class="pr"><small>from</small><b>$85</b><small>/ design</small><div class="t">4–5 days fast BLI · 1–4 weeks SPR</div></div></div>
       <div class="pipe"><span class="st">&nbsp;</span><h3>Sequence → Developable lead</h3><ul><li>Everything in Binding</li><li>+ Tm, SEC</li><li>+ Non-specific binding</li></ul><div class="pr"><small>from</small><b>$225</b><small>/ design</small><div class="t">~3 weeks</div></div></div>
       <div class="pipe"><span class="st">&nbsp;</span><h3>Binding → Function</h3><ul><li>Only designs that passed</li><li>Cellular IC<sub>50</sub></li><li>Per cell line</li></ul><div class="pr"><small>from</small><b>$485</b><small>/ design, per cell line</small><div class="t">~3 weeks</div></div></div>
       <div class="pipe q"><span class="st">Custom</span><h3>Your pipeline</h3><ul><li>Any stages, any order</li><li>One contract</li><li>One data format</li></ul><div class="pr"><b style="margin-left:0">Quoted</b><div class="t">48 h to a quote · 2 weeks to lab start</div></div></div>
@@ -428,26 +436,34 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px max(40px,calc((
 const N=[1,24,48,96,192,384,768];
 // Litmus price per design by tier: [price, turnaround]. Tiers 1–23, 24–95, 96–383, 384+.
 const tier=n=>n<24?0:n<96?1:n<384?2:3;
-const P={BLI:{ht:[[265,'~2 weeks'],[170,'from 5 business days'],[110,'from 5 business days'],[110,'from 5 business days']]},
-         SPR:{ht:[[245,'~2 weeks'],[160,'7–10 days'],[150,'3–4 weeks'],[145,'3–4 weeks']],
-              fast:[[245,'~2 weeks'],[160,'7–10 days'],[160,'7–10 days'],[160,'7–10 days']]}};
-P.BLI.fast=P.BLI.ht;
+// P[readout][measurement][lane]
+const P={BLI:{aff:{ht:[[265,'~2 weeks'],[145,'7–12 days'],[85,'7–12 days'],[85,'7–12 days']],
+                   fast:[[265,'~2 weeks'],[145,'7–12 days'],[145,'4–5 days'],[145,'4–5 days']]},
+              kin:{ht:[[265,'~2 weeks'],[170,'7–12 days'],[110,'7–12 days'],[110,'7–12 days']],
+                   fast:[[265,'~2 weeks'],[170,'7–12 days'],[150,'~8 days'],[150,'~8 days']]}},
+         SPR:{kin:{ht:[[245,'~2 weeks'],[160,'7–10 days'],[150,'3–4 weeks'],[145,'3–4 weeks']]}}};
 const TM=[45,45,35,30];
-let lane='ht',read='BLI';
+let lane='ht',read='BLI',meas='aff';
 const $=id=>document.getElementById(id),fmt=v=>'$'+Math.round(v).toLocaleString();
 function render(){
   const n=N[+$('n').value],k=tier(n);$('nOut').innerHTML=n+' <small>design'+(n>1?'s':'')+'</small>';
-  if(read==='BLI')lane='ht';$('lane').closest('.grp').style.display=read==='BLI'?'none':'';
-  document.querySelectorAll('#lane button').forEach(b=>b.classList.toggle('on',b.dataset.v===lane));
-  const [p,tat]=P[read][lane][k],same=P[read].ht[k][0]===P[read].fast[k][0]&&P[read].ht[k][1]===P[read].fast[k][1];
+  if(!P[read][meas])meas='kin';
+  const M=P[read][meas];if(!M[lane])lane='ht';
+  document.querySelectorAll('#read button').forEach(b=>b.classList.toggle('on',b.dataset.v===read));
+  document.querySelectorAll('#meas button').forEach(b=>{b.classList.toggle('on',b.dataset.v===meas);b.disabled=!P[read][b.dataset.v]});
+  $('measHint').textContent=read==='SPR'?'Affinity (3 point) is BLI only.':'';
+  $('lane').closest('.grp').style.display=M.fast?'':'none';
+  document.querySelectorAll('#lane button').forEach(b=>{b.classList.toggle('on',b.dataset.v===lane);if(M[b.dataset.v])b.querySelector('small').textContent=M[b.dataset.v][k][1]});
+  const [p,tat]=M[lane][k],same=M.fast&&M.ht[k][0]===M.fast[k][0]&&M.ht[k][1]===M.fast[k][1];
   const add=[...document.querySelectorAll('#adds .on')].reduce((a,x)=>a+(x.dataset.p==='tm'?TM[k]:+x.dataset.p),0);
   const t=(p+add)*n;
   $('total').textContent=fmt(t);$('per').textContent=fmt(t/n)+' / design';$('tat').textContent=tat;
-  $('note').textContent=read!=='BLI'&&same?'Same price and turnaround on both lanes at this size.':'';
+  $('note').textContent=same?'Same price and turnaround on both lanes at this size.':'';
 }
 $('n').oninput=render;
 document.querySelectorAll('#lane button').forEach(b=>b.onclick=()=>{lane=b.dataset.v;render()});
-document.querySelectorAll('#read button').forEach(b=>b.onclick=()=>{read=b.dataset.v;document.querySelectorAll('#read button').forEach(x=>x.classList.toggle('on',x===b));render()});
+document.querySelectorAll('#read button').forEach(b=>b.onclick=()=>{read=b.dataset.v;render()});
+document.querySelectorAll('#meas button').forEach(b=>b.onclick=()=>{if(!b.disabled){meas=b.dataset.v;render()}});
 document.querySelectorAll('#adds button').forEach(b=>b.onclick=()=>{b.classList.toggle('on');render()});
 render();
 </script>
